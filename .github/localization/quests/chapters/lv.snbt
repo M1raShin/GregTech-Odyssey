@@ -6,15 +6,39 @@
 	group: "2A1218851E38A2EE"
 	icon: "gtceu:electric_blast_furnace"
 	id: "4015C56C0D562D25"
-	order_index: 3
-	quest_links: [{
-		id: "455E3F6F33BD24B6"
-		linked_quest: "507807175748245C"
-		shape: "gear"
-		size: 1.5d
-		x: 0.5d
-		y: -6.5d
+	images: [{
+		height: 1.1d
+		image: "botania:block/alfheim_portal_swirl"
+		rotation: 0.0d
+		width: 1.1d
+		x: -4.5d
+		y: 3.0d
 	}]
+	order_index: 3
+	quest_links: [
+		{
+			id: "455E3F6F33BD24B6"
+			linked_quest: "507807175748245C"
+			shape: "gear"
+			size: 1.5d
+			x: 0.5d
+			y: -6.5d
+		}
+		{
+			id: "111C9085726F8FA6"
+			linked_quest: "018F46EE6AE97EFD"
+			shape: "square"
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			id: "24E6A7A2360C8265"
+			linked_quest: "5FCFE3D6B36CC409"
+			shape: "square"
+			x: -4.5d
+			y: 3.0d
+		}
+	]
 	quests: [
 		{
 			dependencies: ["507807175748245C"]
@@ -247,8 +271,8 @@
 				item: "gtocore:liquefaction_furnace"
 				type: "item"
 			}]
-			x: -8.25d
-			y: -0.75d
+			x: -12.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -501,11 +525,14 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"{gto.lv.quests.268C28F66FA4C91F.description0}"
+				"[ \"有了它，你可以制作\", { \"text\": \"大型蒸汽机器\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"12FEAB1A9AA1BCA6\" } }, \"了，这能极大地提升你的生产效率\" ]"
 				""
-				"{gto.lv.quests.268C28F66FA4C91F.description1}"
+				"{gto.lv.quests.268C28F66FA4C91F.description0}"
 			]
+			hide_dependent_lines: true
 			id: "268C28F66FA4C91F"
+			shape: "hexagon"
+			size: 1.5d
 			subtitle: "{gto.lv.quests.268C28F66FA4C91F.subtitle}"
 			tasks: [{
 				id: "6DF99BFD9101B32B"
@@ -513,36 +540,21 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 7.5d
+			y: 7.0d
 		}
 		{
-			dependencies: ["268C28F66FA4C91F"]
-			description: [
-				"{gto.lv.quests.35407BF62038B942.description0}"
-				""
-				"[ \"回\", { \"text\": \"蒸汽时代\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"0CFABBAD568B3178\" } }, \"章节看看\" ]"
+			dependencies: [
+				"268C28F66FA4C91F"
+				"018F46EE6AE97EFD"
 			]
-			icon: "gtocore:large_steam_furnace"
-			id: "35407BF62038B942"
-			shape: "diamond"
-			size: 1.5d
-			tasks: [{
-				id: "5B9A1168E09BEEFB"
-				title: "{gto.lv.quests.35407BF62038B942.tasks.5B9A1168E09BEEFB.title}"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: 9.5d
-		}
-		{
-			dependencies: ["268C28F66FA4C91F"]
 			description: [
 				"{gto.lv.quests.12FEAB1A9AA1BCA6.description0}"
 				""
 				"{gto.lv.quests.12FEAB1A9AA1BCA6.description1}"
 			]
+			hide_dependency_lines: true
 			id: "12FEAB1A9AA1BCA6"
-			shape: "diamond"
+			shape: "hexagon"
 			size: 1.5d
 			subtitle: "{gto.lv.quests.12FEAB1A9AA1BCA6.subtitle}"
 			tasks: [{
@@ -550,8 +562,8 @@
 				item: "gtocore:large_steam_circuit_assembler"
 				type: "item"
 			}]
-			x: 3.0d
-			y: 7.5d
+			x: -11.25d
+			y: -1.5d
 		}
 		{
 			dependencies: ["507807175748245C"]
@@ -680,8 +692,8 @@
 				type: "item"
 			}]
 			title: "{gto.lv.quests.2316EB804D47C3A4.title}"
-			x: 8.5d
-			y: -6.0d
+			x: 7.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["33B01E889EE7E990"]
@@ -694,9 +706,7 @@
 				""
 				"{gto.lv.quests.6465CCE684E0DD3B.description4}"
 			]
-			hide_dependency_lines: true
 			id: "6465CCE684E0DD3B"
-			optional: true
 			subtitle: "{gto.lv.quests.6465CCE684E0DD3B.subtitle}"
 			tasks: [
 				{
@@ -721,8 +731,8 @@
 				}
 			]
 			title: "{gto.lv.quests.6465CCE684E0DD3B.title}"
-			x: -1.0d
-			y: 2.0d
+			x: -0.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["6A9DFD965CA33D75"]
@@ -769,10 +779,8 @@
 				""
 				"{gto.lv.quests.58434872C6EC4E32.description2}"
 			]
-			hide_dependency_lines: true
 			icon: "gtceu:maintenance_hatch"
 			id: "58434872C6EC4E32"
-			optional: true
 			subtitle: "{gto.lv.quests.58434872C6EC4E32.subtitle}"
 			tasks: [
 				{
@@ -787,8 +795,8 @@
 				}
 			]
 			title: "{gto.lv.quests.58434872C6EC4E32.title}"
-			x: -1.0d
-			y: 3.0d
+			x: -0.5d
+			y: 2.0d
 		}
 		{
 			dependencies: [
@@ -814,7 +822,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: -8.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["2C63E85A7D29712A"]
@@ -824,7 +832,7 @@
 				item: "gtceu:annealed_copper_ingot"
 				type: "item"
 			}]
-			x: 4.0d
+			x: 2.0d
 			y: -8.5d
 		}
 		{
@@ -838,7 +846,7 @@
 				item: "gtocore:electric_heater"
 				type: "item"
 			}]
-			x: 5.5d
+			x: 3.5d
 			y: -8.5d
 		}
 		{
@@ -890,8 +898,8 @@
 				item: "gtceu:phenol_bucket"
 				type: "item"
 			}]
-			x: -6.5d
-			y: 5.5d
+			x: -7.5d
+			y: 4.5d
 		}
 		{
 			dependencies: ["7E061DC16432D549"]
@@ -904,7 +912,7 @@
 				type: "item"
 			}]
 			x: -6.5d
-			y: 3.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["7E061DC16432D549"]
@@ -945,8 +953,8 @@
 				item: "gtocore:lava_furnace"
 				type: "item"
 			}]
-			x: -8.25d
-			y: -5.25d
+			x: -12.0d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -964,8 +972,8 @@
 				item: "gtocore:energetic_photovoltaic_power_station"
 				type: "item"
 			}]
-			x: -8.25d
-			y: 0.75d
+			x: -10.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["12F3FAEB69397980"]
@@ -973,6 +981,8 @@
 				"{gto.lv.quests.0F5CFFD0108CC61B.description0}"
 				""
 				"{gto.lv.quests.0F5CFFD0108CC61B.description1}"
+				""
+				"{gto.lv.quests.0F5CFFD0108CC61B.description2}"
 			]
 			hide_dependency_lines: true
 			id: "0F5CFFD0108CC61B"
@@ -983,8 +993,8 @@
 				item: "gtocore:generator_array"
 				type: "item"
 			}]
-			x: -8.25d
-			y: 2.25d
+			x: -9.0d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -1027,8 +1037,8 @@
 				item: "gtocore:tree_growth_simulator"
 				type: "item"
 			}]
-			x: -8.25d
-			y: -2.25d
+			x: -13.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["2685D515096F5B28"]
@@ -1205,8 +1215,8 @@
 				item: "gtceu:lv_emitter"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -6.0d
+			x: 5.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["507807175748245C"]
@@ -1217,20 +1227,18 @@
 				item: "gtocore:steel_emitter_base"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -7.0d
+			x: 5.5d
+			y: -8.5d
 		}
 		{
-			dependencies: ["507807175748245C"]
-			hide_dependency_lines: true
 			id: "7F4F5999F7A65E0F"
 			tasks: [{
 				id: "428AB01EAAFD1B6F"
 				item: "gtceu:quartzite_gem"
 				type: "item"
 			}]
-			x: 5.5d
-			y: -6.0d
+			x: 4.0d
+			y: -7.0d
 		}
 		{
 			dependencies: ["5FBCB0C7F914D814"]
@@ -1281,7 +1289,7 @@
 				item: "gtocore:steel_sensor_casing"
 				type: "item"
 			}]
-			x: 7.0d
+			x: 5.5d
 			y: -4.0d
 		}
 		{
@@ -1296,8 +1304,8 @@
 				item: "gtceu:lv_sensor"
 				type: "item"
 			}]
-			x: 7.0d
-			y: -5.0d
+			x: 5.5d
+			y: -5.5d
 		}
 		{
 			dependencies: [
@@ -1328,8 +1336,8 @@
 					type: "item"
 				}
 			]
-			x: 8.5d
-			y: -5.0d
+			x: 7.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["7643029900C2F8B3"]
@@ -1346,7 +1354,7 @@
 				type: "item"
 			}]
 			x: -4.5d
-			y: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1362,7 +1370,7 @@
 				type: "item"
 			}]
 			x: -6.0d
-			y: 2.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["14E5EF3DA1193B6F"]
@@ -1378,7 +1386,7 @@
 				item: "gtceu:lv_cutter"
 				type: "item"
 			}]
-			x: 8.5d
+			x: 7.0d
 			y: -4.0d
 		}
 		{
@@ -1437,7 +1445,7 @@
 				item: "gtceu:cobalt_brass_buzz_saw_blade"
 				type: "item"
 			}]
-			x: 8.5d
+			x: 7.0d
 			y: -2.5d
 		}
 		{
@@ -1462,8 +1470,8 @@
 				item: "gtceu:lv_miner"
 				type: "item"
 			}]
-			x: 5.5d
-			y: -4.0d
+			x: 4.0d
+			y: -5.5d
 		}
 		{
 			dependencies: ["33B01E889EE7E990"]
@@ -1506,24 +1514,6 @@
 			}]
 			x: -6.0d
 			y: 0.5d
-		}
-		{
-			dependencies: ["268C28F66FA4C91F"]
-			description: [
-				"{gto.lv.quests.518FEC9206E3B5A0.description0}"
-				""
-				"{gto.lv.quests.518FEC9206E3B5A0.description1}"
-			]
-			id: "518FEC9206E3B5A0"
-			shape: "diamond"
-			size: 1.5d
-			tasks: [{
-				id: "0FB51EB4F5C498F7"
-				item: "gtocore:large_steam_input_hatch"
-				type: "item"
-			}]
-			x: 0.0d
-			y: 7.5d
 		}
 		{
 			dependencies: ["29896685477AA469"]
@@ -1707,8 +1697,8 @@
 				item: "gtocore:thermal_power_pump"
 				type: "item"
 			}]
-			x: -8.25d
-			y: -3.75d
+			x: -15.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["35347DE9C34F2825"]
@@ -1827,6 +1817,208 @@
 			}]
 			x: 8.0d
 			y: 2.5d
+		}
+		{
+			dependencies: [
+				"020E8B707A8CF794"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.1FEF25B6BDBC00D7.description0}"
+				""
+				"{gto.lv.quests.1FEF25B6BDBC00D7.description1}"
+				""
+				"[ \"尤其要注意你的产物是由离心机还是\", { \"text\": \"热力离心机\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1CF899F39CC99A07\" } }, \"生产而成，两字之差距离远矣\" ]"
+			]
+			id: "1FEF25B6BDBC00D7"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.1FEF25B6BDBC00D7.subtitle}"
+			tasks: [{
+				id: "32F4C71310CC1F7D"
+				item: "gtocore:large_steam_centrifuge"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.1FEF25B6BDBC00D7.title}"
+			x: -13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"268C28F66FA4C91F"
+				"020E8B707A8CF794"
+			]
+			description: [
+				"{gto.lv.quests.1CF899F39CC99A07.description0}"
+				""
+				"[ \"尤其要注意你的产物是由\", { \"text\": \"离心机\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1FEF25B6BDBC00D7\" } }, \"还是热力离心机生产而成，两字之差距离远矣\" ]"
+			]
+			id: "1CF899F39CC99A07"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.1CF899F39CC99A07.subtitle}"
+			tasks: [{
+				id: "6B662D66EAF8C624"
+				item: "gtocore:large_steam_thermal_centrifuge"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.1CF899F39CC99A07.title}"
+			x: -12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"7ADAA0DA032918C5"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.241806C710FDAC27.description0}"
+				""
+				"{gto.lv.quests.241806C710FDAC27.description1}"
+				""
+				"{gto.lv.quests.241806C710FDAC27.description2}"
+				""
+				"{gto.lv.quests.241806C710FDAC27.description3}"
+			]
+			id: "241806C710FDAC27"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.241806C710FDAC27.subtitle}"
+			tasks: [{
+				id: "6CE077C797332677"
+				item: "gtocore:large_steam_ore_washer"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.241806C710FDAC27.title}"
+			x: -11.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"411686C01CB6045F"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"[ \"用法和配置需求都跟\", { \"text\": \"右边那个家伙\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"241806C710FDAC27\" } }, \"是一样的，甚至长得也很像\" ]"
+				""
+				"{gto.lv.quests.0CFABBAD568B3178.description0}"
+				""
+				"{gto.lv.quests.0CFABBAD568B3178.description1}"
+			]
+			id: "0CFABBAD568B3178"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.0CFABBAD568B3178.subtitle}"
+			tasks: [{
+				id: "0971BE2E86BE323A"
+				item: "gtocore:large_steam_bath"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.0CFABBAD568B3178.title}"
+			x: -12.75d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"70166E7FA6559076"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.713A10C0905402EB.description0}"
+				""
+				"{gto.lv.quests.713A10C0905402EB.description1}"
+				""
+				"{gto.lv.quests.713A10C0905402EB.description2}"
+				""
+				"{gto.lv.quests.713A10C0905402EB.description3}"
+			]
+			id: "713A10C0905402EB"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.713A10C0905402EB.subtitle}"
+			tasks: [{
+				id: "0938A17F3C7F5500"
+				item: "gtocore:large_steam_furnace"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.713A10C0905402EB.title}"
+			x: -10.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6AB9089FDE595716"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.2A107C5DD4BC53A3.description0}"
+				""
+				"{gto.lv.quests.2A107C5DD4BC53A3.description1}"
+				""
+				"{gto.lv.quests.2A107C5DD4BC53A3.description2}"
+			]
+			id: "2A107C5DD4BC53A3"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.2A107C5DD4BC53A3.subtitle}"
+			tasks: [{
+				id: "03C1D260B5CFB2AD"
+				item: "gtocore:large_steam_mixer"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.2A107C5DD4BC53A3.title}"
+			x: -12.75d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"5660509FA09D2239"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.740983360C14D97F.description0}"
+				"{gto.lv.quests.740983360C14D97F.description1}"
+				"{gto.lv.quests.740983360C14D97F.description2}"
+				""
+				"{gto.lv.quests.740983360C14D97F.description3}"
+			]
+			id: "740983360C14D97F"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.740983360C14D97F.subtitle}"
+			tasks: [{
+				id: "51D770B38F9704A2"
+				item: "gtocore:large_steam_crusher"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.740983360C14D97F.title}"
+			x: -14.25d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"35AC53D6E8EE6796"
+				"268C28F66FA4C91F"
+			]
+			description: [
+				"{gto.lv.quests.5F192882CBB16A9A.description0}"
+				"{gto.lv.quests.5F192882CBB16A9A.description1}"
+				"{gto.lv.quests.5F192882CBB16A9A.description2}"
+				""
+				"{gto.lv.quests.5F192882CBB16A9A.description3}"
+			]
+			id: "5F192882CBB16A9A"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "{gto.lv.quests.5F192882CBB16A9A.subtitle}"
+			tasks: [{
+				id: "0F84DA23AF506329"
+				item: "gtocore:large_steam_macerator"
+				type: "item"
+			}]
+			title: "{gto.lv.quests.5F192882CBB16A9A.title}"
+			x: -9.75d
+			y: 1.5d
 		}
 	]
 	subtitle: ["{gto.lv.subtitle0}"]

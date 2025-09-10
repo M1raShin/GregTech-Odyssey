@@ -5,6 +5,26 @@
 	group: "2A1218851E38A2EE"
 	icon: "gtocore:stellar_forge"
 	id: "552DDE11AB825B8C"
+	images: [
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -0.5d
+			y: -2.0d
+		}
+	]
 	order_index: 11
 	quest_links: [
 		{
@@ -22,6 +42,13 @@
 			size: 1.5d
 			x: -2.5d
 			y: 1.047619047619051d
+		}
+		{
+			id: "392613EB906CA2E3"
+			linked_quest: "669DBEFFDD7B3496"
+			shape: "square"
+			x: -0.5d
+			y: -2.0d
 		}
 	]
 	quests: [
@@ -101,6 +128,7 @@
 			dependencies: ["208F73ECE425E473"]
 			id: "4C998EF199E7C5D0"
 			shape: "hexagon"
+			size: 1.5d
 			subtitle: "蓝莓甜甜圈"
 			tasks: [{
 				id: "07871F425DC0612C"
@@ -892,6 +920,40 @@
 			}]
 			x: 0.5d
 			y: 6.5d
+		}
+		{
+			dependencies: ["187C5D9C4BFCFD35"]
+			description: [
+				"你可以不做&4UHV&r的，因为你马上要换&6巨构&r了（在做出&6光&e学&6处&e理&6器&e主&6机&r之后），而巨构们&c不需要&r整体框架。"
+				""
+				"这也是你最后一次看到这个系列任务了"
+			]
+			id: "43BFED52CCE2AEF8"
+			optional: true
+			shape: "diamond"
+			subtitle: "升级你的大型机器#5"
+			tasks: [{
+				id: "065A7612B2DCF2A3"
+				item: "gtocore:integral_framework_uhv"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4C998EF199E7C5D0"
+				"27CD17C4B3613171"
+			]
+			description: ["又是魔法！不过这个阶段&6银钻&r并不是必做的东西，你可以等到&aUEV&r再头疼盖亚魂循环"]
+			id: "187C5D9C4BFCFD35"
+			tasks: [{
+				id: "0B04723966A464CE"
+				item: "gtocore:quicksilver_bucket"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
 		}
 	]
 	subtitle: ["Tier9-UHV"]

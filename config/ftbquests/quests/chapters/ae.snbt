@@ -3,7 +3,7 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: "square"
 	filename: "ae"
-	group: "33C930DBAB246BE3"
+	group: ""
 	icon: "ae2:interface"
 	id: "775486FF148AC1FA"
 	images: [
@@ -124,8 +124,8 @@
 			image: "xtonesreworked:block/bitt/12"
 			rotation: 0.0d
 			width: 1.1d
-			x: -3.0d
-			y: 23.5d
+			x: -5.0d
+			y: 21.5d
 		}
 		{
 			color: 16711935
@@ -134,8 +134,8 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.1d
-			x: -3.0d
-			y: 23.5d
+			x: -5.0d
+			y: 21.5d
 		}
 		{
 			color: 16711935
@@ -162,16 +162,16 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.1d
-			x: -3.0d
-			y: 25.5d
+			x: -5.0d
+			y: 23.5d
 		}
 		{
 			height: 1.1d
 			image: "xtonesreworked:block/bitt/12"
 			rotation: 0.0d
 			width: 1.1d
-			x: -3.0d
-			y: 25.5d
+			x: -5.0d
+			y: 23.5d
 		}
 		{
 			color: 16711935
@@ -453,14 +453,6 @@
 		}
 		{
 			height: 1.0d
-			image: "gtocore:item/circuit/suprachronal_iv"
-			rotation: 0.0d
-			width: 1.0d
-			x: -5.5d
-			y: 7.5d
-		}
-		{
-			height: 1.0d
 			image: "gtocore:item/circuit/suprachronal_ev"
 			rotation: 0.0d
 			width: 1.0d
@@ -474,14 +466,6 @@
 			width: 1.0d
 			x: -7.5d
 			y: 9.5d
-		}
-		{
-			height: 1.0d
-			image: "gtocore:item/circuit/suprachronal_luv"
-			rotation: 0.0d
-			width: 1.0d
-			x: -5.7d
-			y: 11.5d
 		}
 		{
 			height: 1.0d
@@ -552,8 +536,8 @@
 			image: "xtonesreworked:block/bitt/12"
 			rotation: 0.0d
 			width: 1.1d
-			x: -7.0d
-			y: 23.5d
+			x: -9.0d
+			y: 21.5d
 		}
 		{
 			color: 16711935
@@ -562,24 +546,16 @@
 			order: 1
 			rotation: 0.0d
 			width: 1.1d
-			x: -7.0d
-			y: 23.5d
-		}
-		{
-			height: 1.0d
-			image: "gtocore:item/circuit/suprachronal_luv"
-			rotation: 0.0d
-			width: 1.0d
-			x: -3.0d
-			y: 23.0d
+			x: -9.0d
+			y: 21.5d
 		}
 		{
 			height: 1.0d
 			image: "gtocore:item/circuit/suprachronal_mv"
 			rotation: 0.0d
 			width: 1.0d
-			x: -7.0d
-			y: 23.0d
+			x: -9.5d
+			y: 21.5d
 		}
 		{
 			height: 1.0d
@@ -745,14 +721,6 @@
 		}
 		{
 			height: 1.0d
-			image: "gtocore:item/circuit/suprachronal_ev"
-			rotation: 0.0d
-			width: 1.0d
-			x: -3.5d
-			y: 1.5d
-		}
-		{
-			height: 1.0d
 			image: "gtocore:item/circuit/suprachronal_lv"
 			rotation: 0.0d
 			width: 1.0d
@@ -764,16 +732,8 @@
 			image: "gtocore:item/circuit/suprachronal_ev"
 			rotation: 0.0d
 			width: 1.0d
-			x: -3.5d
-			y: 11.5d
-		}
-		{
-			height: 1.0d
-			image: "gtocore:item/circuit/suprachronal_ev"
-			rotation: 0.0d
-			width: 1.0d
-			x: -1.5d
-			y: 3.5d
+			x: 1.0d
+			y: 12.5d
 		}
 		{
 			height: 1.0d
@@ -783,18 +743,343 @@
 			x: -3.5d
 			y: 3.5d
 		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -20.0d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -19.0d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 4.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -20.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -20.0d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -18.0d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_ring"
+			rotation: 0.0d
+			width: 1.0d
+			x: -19.0d
+			y: 6.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/quantum_link"
+			order: 2
+			rotation: 0.0d
+			width: 1.0d
+			x: -19.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "ae2:item/quantum_entangled_singularity"
+			order: 1
+			rotation: 0.0d
+			width: 1.0d
+			x: -19.0d
+			y: 5.0d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_hv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -19.5d
+			y: 11.15d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_mv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.5d
+			y: 11.15d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:textures/gui/overlay/out_slot_overlay.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.85d
+			y: 15.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:textures/gui/overlay/in_slot_overlay.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.85d
+			y: 13.0d
+		}
+		{
+			height: 1.0d
+			image: "gtceu:block/cover/overlay_display_emissive"
+			rotation: 0.0d
+			width: 1.0d
+			x: -9.7d
+			y: 16.8d
+		}
+		{
+			height: 0.8d
+			image: "gtmthings:textures/overlay/inventory_configurator.png"
+			rotation: 0.0d
+			width: 0.8d
+			x: -15.75d
+			y: 17.3d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_hv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			height: 3.0d
+			image: "ae2:textures/logo_appied_energistics.png"
+			rotation: 0.0d
+			width: 9.27d
+			x: -8.5d
+			y: -1.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_luv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.7d
+			y: 7.5d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_iv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 11.5d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_hv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -19.0d
+			y: 21.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -19.0d
+			y: 19.5d
+		}
+		{
+			height: 1.1d
+			image: "xtonesreworked:block/bitt/12"
+			rotation: 0.0d
+			width: 1.1d
+			x: -19.0d
+			y: 21.5d
+		}
+		{
+			color: 16711935
+			height: 1.1d
+			image: "ftbquests:block/barrier_open"
+			order: 1
+			rotation: 0.0d
+			width: 1.1d
+			x: -19.0d
+			y: 19.5d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_iv"
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.5d
+			y: 11.5d
+		}
+		{
+			height: 1.0d
+			image: "gtocore:item/circuit/suprachronal_ev"
+			rotation: 0.0d
+			width: 1.0d
+			x: -5.5d
+			y: 21.5d
+		}
 	]
 	order_index: 4
-	quest_links: [{
-		id: "73C7693D280F6D40"
-		linked_quest: "19B006CEA837B6B4"
-		x: -1.0d
-		y: 3.5d
-	}]
+	quest_links: [
+		{
+			id: "73C7693D280F6D40"
+			linked_quest: "19B006CEA837B6B4"
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			id: "75E370724DA4C036"
+			linked_quest: "029CAD5FD378D3E1"
+			x: -19.0d
+			y: 21.5d
+		}
+	]
 	quests: [
 		{
-			dependencies: ["298BEC345930429A"]
+			dependencies: [
+				"298BEC345930429A"
+				"745B1AE1F523FD78"
+			]
 			description: [
+				"你可以开始着手发展AE了！"
+				""
 				"非专家模式默认&c无频道数量限制&r，不需要接入&6ME控制器&r，只需要确保为当前网络提供足够的能量即可"
 				""
 				"可以使用&6ME控制器&r来替代&6能源接收器&r，但后期可能会因为加载过多频道造成额外的延迟，请斟酌使用控制器"
@@ -804,8 +1089,11 @@
 			rewards: [{
 				id: "30B07582F8B7CC7C"
 				item: "ae2:network_tool"
+				team_reward: false
 				type: "item"
 			}]
+			shape: "gear"
+			size: 2.0d
 			subtitle: "没有频道的AE真好"
 			tasks: [
 				{
@@ -821,21 +1109,24 @@
 				}
 			]
 			title: "应用能源起步"
-			x: -11.0d
-			y: 3.5d
+			x: -9.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
 				"0E9F8C57145D61AB"
-				"0A68C0CFACCB6C07"
+				"6BB3386725B228D5"
+				"752E02060595192D"
 			]
 			description: [
-				"放入存储元件，AE网络几乎可以存储任何东西"
+				"放入&6存储元件&r，ME网络几乎可以存储任何东西"
 				""
-				"避免将大量带有NBT的物品存入网络，虽然存储元件没有种类限制了，但依然会造成不可避免的性能延迟"
+				"&n避免将大量带有NBT的物品存入网络&r，虽然存储元件没有种类限制了，但依然会造成不可避免的&4性能延迟&r"
 			]
 			icon: "ae2:drive"
 			id: "041ABD90CDDE00AA"
+			shape: "hexagon"
+			size: 1.5d
 			subtitle: "你的网络存储~扩容区"
 			tasks: [{
 				id: "7D61B797BE889A30"
@@ -916,7 +1207,11 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["0E9F8C57145D61AB"]
+			dependencies: [
+				"0E9F8C57145D61AB"
+				"4048DC145B875748"
+			]
+			dependency_requirement: "one_completed"
 			description: [
 				"使用催化器加速母岩生成"
 				""
@@ -1023,25 +1318,13 @@
 			}]
 			title: "检查网络的工具"
 			x: -15.0d
-			y: 3.5d
-		}
-		{
-			dependencies: ["592D975F3146151E"]
-			description: ["配合&6样板供应器&r进行自动化合成，虽然在&8LV&r阶段你就可以制造它，但在普通/专家难度你需要达到&6HV&r阶段才可以建立自动合成系统"]
-			icon: "ae2:molecular_assembler"
-			id: "018F46EE6AE97EFD"
-			subtitle: "记得插加速卡"
-			tasks: [{
-				id: "349538FDCDF76AE2"
-				item: "ae2:molecular_assembler"
-				type: "item"
-			}]
-			title: "原版合成配方的工作方块"
-			x: -7.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["018F46EE6AE97EFD"]
+			dependencies: [
+				"018F46EE6AE97EFD"
+				"6A8869A6275ECA3E"
+			]
 			description: [
 				"&8Credit:MC百科&r"
 				"每个&6装配矩阵样板核心&r都可以容纳&236&r个&6合成样板&r，相当于&24&r个&6ME样板供应器&r或&21&r个&6ME扩展样板供应器&r"
@@ -1092,7 +1375,10 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["65F8F5D59B949D3B"]
+			dependencies: [
+				"65F8F5D59B949D3B"
+				"2F6C81E3B10365E8"
+			]
 			description: ["不存在总成版本"]
 			icon: "gtceu:me_input_bus"
 			id: "2DAEB70539AACE1A"
@@ -1109,7 +1395,7 @@
 					type: "item"
 				}
 			]
-			title: "ME输入总线/仓"
+			title: "ME输入总线和ME输入仓"
 			x: -7.0d
 			y: 9.5d
 		}
@@ -1140,11 +1426,11 @@
 			y: 5.5d
 		}
 		{
-			dependencies: ["76512605B551599A"]
-			description: [
-				"和纠缠方块类似，相当于隔空操作方块进行物流"
-				"进阶版本可同时绑定20个目标，螺丝刀点击可切换轮询模式"
+			dependencies: [
+				"76512605B551599A"
+				"0A9501C9027AC03D"
 			]
+			description: ["和纠缠方块类似，可以代理一个流体或物品容器，相当于隔空操作方块进行物流！"]
 			icon: "gtocore:tesseract_generator"
 			id: "5F522D73AF5F1B2F"
 			subtitle: "比镜像更好"
@@ -1201,8 +1487,15 @@
 			y: 19.5d
 		}
 		{
-			dependencies: ["65F8F5D59B949D3B"]
-			description: ["该类仓可以让机器使用异步输出，让配方输出完全不占用TPS"]
+			dependencies: [
+				"65F8F5D59B949D3B"
+				"2F6C81E3B10365E8"
+			]
+			description: [
+				"将多方块机器的产物直接输出到ME网络！"
+				""
+				"该类仓可以让机器使用异步输出，让配方输出完全不占用TPS"
+			]
 			id: "69DF9DE9F7176FD0"
 			tasks: [
 				{
@@ -1216,7 +1509,7 @@
 					type: "item"
 				}
 			]
-			title: "ME输出总线/仓"
+			title: "ME输出总线和ME输出仓"
 			x: -7.0d
 			y: 7.5d
 		}
@@ -1226,6 +1519,7 @@
 				"自动按发配数量翻倍样板，因此无需并行单元"
 				"直接消耗输入，提取输出到机器，没有模拟合成工序"
 			]
+			icon: "gtocore:super_molecular_assembler"
 			id: "05833AD0EAA634A7"
 			subtitle: "比装配矩阵更快，性能更好"
 			tasks: [
@@ -1244,14 +1538,17 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["49A3CCDF6CABEEA1"]
+			dependencies: [
+				"49A3CCDF6CABEEA1"
+				"1E239C34C36FAD60"
+				"10F52803BCD77DA0"
+			]
 			description: [
-				"字节计算同存储元件"
+				"&6ME驱动器&r的多方块版本，格雷公司™主脑的唯一数据中心，由于你晋升到了&dLuV&r阶段，公司为你开放了制作这台&4终&r&9极&r&e存&r&a储&r&d器&r的权限以满足你的所需"
 				""
-				"&6ME驱动器&r的多方块版本，不同级别的&6存储核心&r能存储的数据量也不同"
-				"&6存储核心&r可以&e混搭&r安装"
+				"不同级别的&6存储核心&r能存储的数据量也不同。&6存储核心&r可以&e混搭&r安装"
 				""
-				"通过&6ME存储访问仓&r来读取物品"
+				"通过&6ME存储访问仓&r连接ME网络"
 				""
 				"&7&m记得供电&r"
 			]
@@ -1274,18 +1571,11 @@
 			y: 11.5d
 		}
 		{
-			description: [""]
-			id: "0BDCD6AAFF56A0EB"
-			tasks: [{
-				id: "60BEC1AB769C2A40"
-				item: "gtocore:coordinate_card"
-				type: "item"
-			}]
-			x: 1.5d
-			y: 12.5d
-		}
-		{
-			dependencies: ["0BC456B4331C09F5"]
+			dependencies: [
+				"0BC456B4331C09F5"
+				"2544898A725CC1A3"
+			]
+			description: ["不会消耗催化剂的耐久"]
 			id: "6F43BA73FE817566"
 			tasks: [{
 				id: "00521BD2414BD997"
@@ -1296,7 +1586,10 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["0BC456B4331C09F5"]
+			dependencies: [
+				"0BC456B4331C09F5"
+				"256F90AFB461107E"
+			]
 			id: "62402E1DBC9CF1B4"
 			tasks: [{
 				id: "4CE2A5638E10CE7C"
@@ -1307,8 +1600,12 @@
 			y: 7.5d
 		}
 		{
-			dependencies: ["62402E1DBC9CF1B4"]
+			dependencies: [
+				"62402E1DBC9CF1B4"
+				"1612D1DEB3A7BE2D"
+			]
 			id: "669DBEFFDD7B3496"
+			subtitle: "样板总成再次升级！"
 			tasks: [{
 				id: "2F54086EC6BEF54D"
 				item: "gtocore:me_extend_pattern_buffer_ultra"
@@ -1340,16 +1637,22 @@
 				""
 				"你也可以选择其他方法："
 				""
-				"· 筛选纯净赛特斯石英矿"
+				"·&6 世界交互&r"
+				"· &6筛选纯净赛特斯石英矿&r"
+				"· &6高压釜&r"
+				"· &6聚爆&r"
+				"· &6村民交易&r"
+				"· &6物质重组&r"
 			]
 			id: "0A68C0CFACCB6C07"
-			size: 1.0d
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "09D12910D6C8D847"
 				item: "ae2:certus_quartz_crystal"
 				type: "item"
 			}]
-			x: -11.0d
+			x: -13.0d
 			y: 9.5d
 		}
 		{
@@ -1377,7 +1680,7 @@
 				}
 			]
 			x: -9.0d
-			y: 5.5d
+			y: 4.5d
 		}
 		{
 			id: "2695890B68ED84DE"
@@ -1386,7 +1689,7 @@
 				item: "ae2:inscriber"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -11.0d
 			y: 3.5d
 		}
 		{
@@ -1397,8 +1700,8 @@
 				item: "expatternprovider:ex_inscriber"
 				type: "item"
 			}]
-			x: -9.0d
-			y: 1.5d
+			x: -13.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["5FCFE3D6B36CC409"]
@@ -1409,8 +1712,8 @@
 				item: "ae2:vibration_chamber"
 				type: "item"
 			}]
-			x: -13.0d
-			y: 3.5d
+			x: -11.0d
+			y: 1.5d
 		}
 		{
 			dependencies: [
@@ -1418,6 +1721,8 @@
 				"21C0E1FEC1347A3A"
 			]
 			id: "0E9F8C57145D61AB"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "7070C90E24C87F4A"
 				item: "ae2:fluix_glass_cable"
@@ -1448,12 +1753,14 @@
 				"· &6聚爆&r，搅一搅，爆一爆！谁让你无意中处理出了太多无用的&e炸药&r和&e粉末&r呢！"
 			]
 			id: "21C0E1FEC1347A3A"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "7ED42C8BA56F2A6C"
 				item: "ae2:fluix_crystal"
 				type: "item"
 			}]
-			x: -13.0d
+			x: -15.0d
 			y: 11.5d
 		}
 		{
@@ -1469,11 +1776,12 @@
 				item: "ae2:certus_quartz_dust"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -11.0d
 			y: 9.5d
 		}
 		{
 			dependencies: ["0A68C0CFACCB6C07"]
+			description: [""]
 			id: "2E9889C32059C956"
 			tasks: [{
 				id: "1320ADE7F3BBF4F7"
@@ -1481,10 +1789,15 @@
 				type: "item"
 			}]
 			x: -13.0d
-			y: 9.5d
+			y: 11.5d
 		}
 		{
-			dependencies: ["69DF9DE9F7176FD0"]
+			dependencies: [
+				"69DF9DE9F7176FD0"
+				"10F52803BCD77DA0"
+				"2DAEB70539AACE1A"
+			]
+			description: ["和普通输出总成类似，能够同时输出物品和流体"]
 			id: "498909CBDFB62BF6"
 			tasks: [{
 				id: "37F194EF5817C03F"
@@ -1524,6 +1837,8 @@
 			]
 			dependency_requirement: "one_completed"
 			id: "592D975F3146151E"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [
 				{
 					id: "2EB31741E39CA278"
@@ -1559,7 +1874,7 @@
 				item: "ae2:storage_bus"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -15.0d
 			y: 17.5d
 		}
 		{
@@ -1573,8 +1888,8 @@
 				item: "ae2:storage_monitor"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 21.5d
+			x: -9.0d
+			y: 19.5d
 		}
 		{
 			dependencies: ["21C0E1FEC1347A3A"]
@@ -1600,8 +1915,8 @@
 				item: "merequester:requester"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 11.5d
+			x: 1.5d
+			y: 12.5d
 		}
 		{
 			dependencies: [
@@ -1625,17 +1940,23 @@
 				item: "expatternprovider:precise_storage_bus"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 17.5d
+			x: -15.0d
+			y: 19.5d
 		}
 		{
-			dependencies: ["592D975F3146151E"]
+			dependencies: [
+				"592D975F3146151E"
+				"7E963A64B5EB7C20"
+			]
+			description: ["有了它你才可以开始自动合成"]
 			id: "43974ABFAE99587B"
+			subtitle: "自动合成起步"
 			tasks: [{
 				id: "7A86F105A3662E4F"
 				item: "ae2:pattern_provider"
 				type: "item"
 			}]
+			title: "自动合成系统的第一块拼图"
 			x: -7.0d
 			y: 5.5d
 		}
@@ -1861,7 +2182,9 @@
 			y: 15.5d
 		}
 		{
+			dependencies: ["034D579A41F2ED3D"]
 			description: ["大化反的好朋友"]
+			hide_dependency_lines: true
 			id: "7C9277B717E90328"
 			tasks: [{
 				id: "3F38FDBF29B99345"
@@ -1880,7 +2203,7 @@
 				type: "item"
 			}]
 			x: -11.0d
-			y: 21.5d
+			y: 23.5d
 		}
 		{
 			dependencies: ["7C9277B717E90328"]
@@ -1891,7 +2214,7 @@
 				type: "item"
 			}]
 			x: -11.0d
-			y: 23.5d
+			y: 21.5d
 		}
 		{
 			dependencies: ["04581C43F7B0BBCE"]
@@ -1906,6 +2229,7 @@
 		}
 		{
 			dependencies: ["364CBD1EB949F7ED"]
+			hide_dependent_lines: true
 			id: "04581C43F7B0BBCE"
 			tasks: [{
 				id: "5E6B5B051545303E"
@@ -1946,7 +2270,7 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: 11.5d
+			y: 9.5d
 		}
 		{
 			dependencies: ["4736D9B3A2EE6AD8"]
@@ -1961,7 +2285,7 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: 9.5d
+			y: 7.5d
 		}
 		{
 			dependencies: ["1E478682EAC0C56B"]
@@ -1976,7 +2300,7 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: 7.5d
+			y: 5.5d
 		}
 		{
 			dependencies: ["65E52B0DB278156A"]
@@ -1987,7 +2311,7 @@
 				type: "item"
 			}]
 			x: -15.0d
-			y: 5.5d
+			y: 3.5d
 		}
 		{
 			id: "4B0052A81F69BABA"
@@ -2612,7 +2936,10 @@
 			y: 10.5d
 		}
 		{
-			dependencies: ["0E9F8C57145D61AB"]
+			dependencies: [
+				"0E9F8C57145D61AB"
+				"7E963A64B5EB7C20"
+			]
 			dependency_requirement: "all_started"
 			description: ["现在合成存储器与并行单元的底层代码已经被大幅度修改，性能&4极为强悍&r，放心使用即可"]
 			hide_dependency_lines: true
@@ -2622,6 +2949,7 @@
 				item: "ae2:crafting_unit"
 				type: "item"
 			}]
+			title: "自动合成系统的第二块拼图"
 			x: 1.5d
 			y: 10.5d
 		}
@@ -2637,9 +2965,14 @@
 			y: 11.5d
 		}
 		{
-			dependencies: ["2C7608B4F5962E55"]
+			dependencies: [
+				"2C7608B4F5962E55"
+				"6A8869A6275ECA3E"
+			]
 			description: ["没有什么实际用处，只作为合成材料使用"]
 			id: "23D906A09C3631CB"
+			shape: "hexagon"
+			size: 1.5d
 			tasks: [{
 				id: "4843EAF3AA9607E1"
 				item: "ae2:wireless_receiver"
@@ -2700,13 +3033,20 @@
 			y: 7.5d
 		}
 		{
+			dependencies: ["034D579A41F2ED3D"]
+			description: [
+				"AE模组经过GTOCore大量修改，字节限制与原版稍有不同，&e无类型数量限制，也无类型字节占用&r"
+				""
+				"字节的计算与原版相同，即可存储物品/流体数量为字节数*8"
+			]
+			hide_dependency_lines: true
 			id: "6E6AA64B96E291BC"
 			tasks: [{
 				id: "0450C770D74260AC"
 				item: "ae2:cell_workbench"
 				type: "item"
 			}]
-			x: -13.0d
+			x: 1.5d
 			y: 5.5d
 		}
 		{
@@ -2720,8 +3060,8 @@
 				item: "ae2:quantum_ring"
 				type: "item"
 			}]
-			x: -15.0d
-			y: 13.5d
+			x: -17.0d
+			y: 7.5d
 		}
 		{
 			dependencies: ["2C7608B4F5962E55"]
@@ -2737,6 +3077,8 @@
 		{
 			description: [""]
 			id: "0B36C7D7D1594CB7"
+			shape: "hexagon"
+			size: 1.5d
 			subtitle: "AE学——照亮世界！"
 			tasks: [
 				{
@@ -2757,8 +3099,8 @@
 					type: "item"
 				}
 			]
-			x: -7.0d
-			y: 19.5d
+			x: -9.0d
+			y: 17.5d
 		}
 		{
 			dependencies: [
@@ -2799,8 +3141,8 @@
 				item: "expatternprovider:tag_storage_bus"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 17.5d
+			x: -15.0d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -2847,8 +3189,8 @@
 				item: "expatternprovider:mod_storage_bus"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 17.5d
+			x: -15.0d
+			y: 23.5d
 		}
 		{
 			dependencies: ["145E176D0807D81C"]
@@ -2859,8 +3201,8 @@
 				item: "ae2:pattern_encoding_terminal"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 19.5d
+			x: -3.0d
+			y: 17.5d
 		}
 		{
 			dependencies: ["032C0D887FDC913A"]
@@ -2870,8 +3212,8 @@
 				item: "ae2:crafting_terminal"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 19.5d
+			x: -5.0d
+			y: 17.5d
 		}
 		{
 			dependencies: ["0B36C7D7D1594CB7"]
@@ -2882,8 +3224,8 @@
 				item: "ae2:terminal"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 19.5d
+			x: -7.0d
+			y: 17.5d
 		}
 		{
 			dependencies: ["0B36C7D7D1594CB7"]
@@ -2894,8 +3236,8 @@
 				item: "ae2:pattern_access_terminal"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 23.5d
+			x: -7.0d
+			y: 21.5d
 		}
 		{
 			dependencies: [
@@ -2916,8 +3258,8 @@
 				item: "ae2:wireless_terminal"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 21.5d
+			x: -7.0d
+			y: 19.5d
 		}
 		{
 			dependencies: [
@@ -2936,8 +3278,8 @@
 				}
 				type: "item"
 			}]
-			x: -3.0d
-			y: 21.5d
+			x: -5.0d
+			y: 19.5d
 		}
 		{
 			dependencies: [
@@ -2953,8 +3295,8 @@
 				item: "ae2wtlib:wireless_pattern_access_terminal"
 				type: "item"
 			}]
-			x: -5.0d
-			y: 25.5d
+			x: -7.0d
+			y: 23.5d
 		}
 		{
 			dependencies: [
@@ -2969,8 +3311,8 @@
 				item: "ae2wtlib:wireless_pattern_encoding_terminal"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 21.5d
+			x: -3.0d
+			y: 19.5d
 		}
 		{
 			dependencies: [
@@ -2988,8 +3330,8 @@
 				item: "ae2wtlib:wireless_universal_terminal"
 				type: "item"
 			}]
-			x: -1.0d
-			y: 25.5d
+			x: -3.0d
+			y: 23.5d
 		}
 		{
 			dependencies: [
@@ -3005,19 +3347,23 @@
 				item: "gtocore:wireless_me2in1_terminal"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 25.5d
+			x: -5.0d
+			y: 23.5d
 		}
 		{
-			dependencies: ["1DB79F4A3D08D7FB"]
+			dependencies: [
+				"1DB79F4A3D08D7FB"
+				"5B98FF5DDD4B2629"
+			]
+			description: ["2合1终端整合了样板管理和样板编码的功能，能够批量编码一系列同种类的样板，支持一键填充配方！"]
 			id: "79B00A56EED55DBD"
 			tasks: [{
 				id: "1EB2B00D8C53D6D6"
 				item: "gtocore:me_2in1_terminal"
 				type: "item"
 			}]
-			x: -3.0d
-			y: 23.5d
+			x: -5.0d
+			y: 21.5d
 		}
 		{
 			dependencies: ["2C7608B4F5962E55"]
@@ -3140,8 +3486,8 @@
 				item: "expatternprovider:caner"
 				type: "item"
 			}]
-			x: -11.0d
-			y: 1.5d
+			x: -13.0d
+			y: 5.5d
 		}
 		{
 			dependencies: [
@@ -3155,7 +3501,7 @@
 				item: "expatternprovider:ex_charger"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -17.0d
 			y: 19.5d
 		}
 		{
@@ -3166,7 +3512,7 @@
 				item: "ae2:charger"
 				type: "item"
 			}]
-			x: -9.0d
+			x: -17.0d
 			y: 21.5d
 		}
 		{
@@ -3253,12 +3599,21 @@
 				""
 				"&a搭建一面监控器墙!&r"
 			]
+			icon: "gtocore:basic_monitor"
 			id: "00B868BD06F99B86"
-			tasks: [{
-				id: "6838A389F0F1386F"
-				item: "gtocore:basic_monitor"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "6838A389F0F1386F"
+					item: "gtocore:basic_monitor"
+					type: "item"
+				}
+				{
+					id: "6A41B263F440A373"
+					item: "gtocore:coordinate_card"
+					optional_task: true
+					type: "item"
+				}
+			]
 			x: 1.5d
 			y: 13.5d
 		}
@@ -3270,11 +3625,14 @@
 				item: "gtocore:exchange_storage_monitor"
 				type: "item"
 			}]
-			x: -7.0d
-			y: 23.5d
+			x: -9.0d
+			y: 21.5d
 		}
 		{
-			dependencies: ["1EED90EE9774CD7A"]
+			dependencies: [
+				"1EED90EE9774CD7A"
+				"63773B34911D0234"
+			]
 			id: "17CEA439C0110AFA"
 			tasks: [{
 				id: "20A3954946CB5C6E"
@@ -3329,6 +3687,7 @@
 		}
 		{
 			dependencies: ["4736D9B3A2EE6AD8"]
+			hide_dependency_lines: true
 			id: "15CB5076FDDCAE6F"
 			tasks: [{
 				id: "7AC90E4AA34BB9F1"
@@ -3351,7 +3710,7 @@
 		}
 		{
 			dependencies: ["570652D76CB788E9"]
-			description: ["一般是先给终端装上&6量子桥卡&r，然后才会用它来做跨维度传输。"]
+			description: ["一般是先给终端装上&6量子桥卡&r，然后才会用它来做跨维度传输"]
 			id: "176C374E1C0EA92F"
 			tasks: [{
 				count: 2L
@@ -3375,38 +3734,22 @@
 			y: 13.5d
 		}
 		{
-			id: "5F96077A62E88635"
-			tasks: [{
-				id: "0A1291D6E22A2282"
-				item: "ae2:blank_pattern"
-				type: "item"
-			}]
-			x: -7.0d
-			y: 3.5d
-		}
-		{
 			dependencies: ["5F96077A62E88635"]
 			id: "2A45B9AC7AD09478"
-			tasks: [{
-				id: "4C887C6C3816526F"
-				item: "gtocore:pattern_modifier_pro"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "4C887C6C3816526F"
+					item: "gtocore:pattern_modifier_pro"
+					type: "item"
+				}
+				{
+					id: "1B2375466F9C3A17"
+					item: "expatternprovider:pattern_modifier"
+					type: "item"
+				}
+			]
 			x: -5.0d
 			y: 3.5d
-		}
-		{
-			description: [
-				"AE存储经过GTOCore大量修改，字节限制与原版稍有不同，&e无类型数量限制，也无类型字节占用&r，均分卡在这里"
-				"字节的计算按照原版，即可存储物品/流体数量为字节数*8"
-			]
-			id: "4BC33E07294A6575"
-			tasks: [{
-				id: "4487B3A798A1DB11"
-				type: "checkmark"
-			}]
-			x: 1.5d
-			y: 5.5d
 		}
 		{
 			dependencies: ["09AC98B47AF82011"]
@@ -3462,19 +3805,6 @@
 			}]
 			x: -19.0d
 			y: 17.5d
-		}
-		{
-			dependencies: ["5F522D73AF5F1B2F"]
-			description: ["进阶版本可同时绑定20个目标，螺丝刀点击可切换轮询模式"]
-			id: "6029E522F10F15E0"
-			tasks: [{
-				id: "35AF0A188125EE6C"
-				item: "gtocore:advanced_tesseract_generator"
-				type: "item"
-			}]
-			title: "进阶超立方效应"
-			x: -19.0d
-			y: 21.5d
 		}
 		{
 			dependencies: ["5608772A39C07EC1"]
@@ -3575,6 +3905,96 @@
 			title: "光通染色球"
 			x: -23.0d
 			y: 15.5d
+		}
+		{
+			dependencies: [
+				"176C374E1C0EA92F"
+				"6BA5CF66F0CE3119"
+				"0B8E06206D29E420"
+			]
+			description: ["摆放两个如上图所示的量子桥，将一组量子缠绕态奇点放入其中，两座量子桥就可以跨维度相连"]
+			hide_dependency_lines: true
+			icon: "gtocore:quantum_anomaly"
+			id: "5627B38033AF2674"
+			shape: "pentagon"
+			tasks: [{
+				id: "11FAB9B0FC585C92"
+				type: "checkmark"
+			}]
+			title: "搭建量子桥"
+			x: -19.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"32B3E6812521AB70"
+				"49CD464A77D897E3"
+				"61D19307E3E7118B"
+			]
+			description: [
+				"这个多方块机器是格雷公司™最强大的主脑（合成CPU），最多支持481个&6合成存储核心&r，可安装&6并行控制仓&r提高CPU并行数，&6存储核心&r可以&e混搭&r安装"
+				""
+				"虽然控制器方块只需要&9IV&r电路和&dEV&r组装机，但是&6高能机械方块&r在&9IV&r阶段才能制作"
+				""
+				"&e存储容量&r = 已安装的&6合成存储核心&r容量之和"
+				"&e并行数&r = 并行控制仓的并行数 * 已安装&6合成存储核心&r个数"
+				"&e线程数&r = 4^结构玻璃等级"
+			]
+			id: "5F7635CC667AD219"
+			min_width: 225
+			tasks: [{
+				id: "36AA8548A657EF32"
+				item: "gtocore:me_cpu"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			dependencies: [
+				"592D975F3146151E"
+				"33B01E889EE7E990"
+			]
+			description: [
+				"最开始用来制造&6大型蒸汽电路组装机&r"
+				""
+				"配合&6样板供应器&r进行自动化合成，虽然在&8LV&r阶段你就可以制造它，但在普通/专家难度你需要达到&6HV&r阶段才可以建立自动合成系统"
+			]
+			icon: "ae2:molecular_assembler"
+			id: "018F46EE6AE97EFD"
+			subtitle: "记得插加速卡"
+			tasks: [{
+				id: "349538FDCDF76AE2"
+				item: "ae2:molecular_assembler"
+				type: "item"
+			}]
+			title: "原版合成配方的工作方块"
+			x: -7.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["21C0E1FEC1347A3A"]
+			id: "4048DC145B875748"
+			tasks: [{
+				id: "026172D1661F33F7"
+				item: "expatternprovider:crystal_fixer"
+				type: "item"
+			}]
+			x: -15.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["0C2743077DB8406F"]
+			description: ["有了它你才可以开始自动合成"]
+			id: "5F96077A62E88635"
+			tasks: [{
+				id: "0A1291D6E22A2282"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			title: "自动合成系统的第三块拼图"
+			x: -7.0d
+			y: 3.5d
 		}
 	]
 	subtitle: ["Applied Energistics 2"]
